@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark cinema background -->
+    <path
+        android:fillColor="#0B0E14"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Outer subtle ring -->
+    <path
+        android:fillColor="#131822"
+        android:pathData="M54,14a40,40 0 1,0 0,80a40,40 0 1,0 0,-80z" />
+    <!-- Play triangle -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M43,35 L43,73 L74,54 Z" />
+    <!-- Multi-track audio bars -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M26,46h4v16h-4zM33,40h4v28h-4z" />
+</vector>
